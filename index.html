@@ -1,0 +1,513 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sundhar Kumar | Software Engineer</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+
+  <!-- ─── Cursor ─────────────────────────────────────────────── -->
+  <div class="cursor-dot"></div>
+  <div class="cursor-outline"></div>
+
+  <!-- ─── Navbar ─────────────────────────────────────────────── -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-logo">SK<span class="accent">.</span></div>
+    <ul class="nav-links">
+      <li><a href="#hero">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <a href="SK-RESUME-FEB-2026.pdf" download class="btn-resume">
+      <i class="fas fa-download"></i> Resume
+    </a>
+    <button class="hamburger" id="hamburger" aria-label="menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- ─── Hero ────────────────────────────────────────────────── -->
+  <section class="hero" id="hero">
+    <canvas id="particles"></canvas>
+    <div class="hero-content">
+      <p class="hero-greeting">Hi, I'm</p>
+      <h1 class="hero-name">Sundhar Kumar</h1>
+      <div class="hero-role">
+        <span class="static-text">I build </span>
+        <span class="typed-text" id="typed"></span>
+        <span class="cursor-blink">|</span>
+      </div>
+      <p class="hero-desc">
+        Backend Developer · 5+ Years · Python · AWS · Azure · IoT
+      </p>
+      <div class="hero-cta">
+        <a href="#projects" class="btn btn-primary">View My Work</a>
+        <a href="#contact" class="btn btn-outline">Get In Touch</a>
+      </div>
+      <div class="hero-socials">
+        <a href="https://linkedin.com/in/sundhar-kumar-0352a0141" target="_blank"><i class="fab fa-linkedin"></i></a>
+        <a href="https://github.com/SUNDHAR-K2024" target="_blank"><i class="fab fa-github"></i></a>
+        <a href="https://gitlab.com/sundharsbna" target="_blank"><i class="fab fa-gitlab"></i></a>
+        <a href="mailto:kumarsundhar12@gmail.com"><i class="fas fa-envelope"></i></a>
+      </div>
+    </div>
+    <div class="hero-scroll-indicator">
+      <div class="scroll-mouse"><div class="scroll-wheel"></div></div>
+      <span>Scroll Down</span>
+    </div>
+  </section>
+
+  <!-- ─── About ───────────────────────────────────────────────── -->
+  <section class="section about" id="about">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">01. About Me</span>
+        <h2 class="section-title">Who I Am</h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-image reveal">
+          <div class="image-wrapper">
+            <img src="sk-profile.png" alt="Sundhar Kumar" class="profile-photo" />
+            <div class="image-border"></div>
+            <div class="image-dots"></div>
+          </div>
+        </div>
+        <div class="about-text reveal">
+          <p>
+            I'm a <strong>Experienced Backend Developer</strong> with over
+            <strong>5 years</strong> of expertise in Python (Flask, FastAPI),
+            specializing in cloud computing and scalable API development.
+          </p>
+          <p>
+            Proficient in <strong>AWS</strong> and <strong>Azure</strong> with hands-on
+            experience in real-time data processing, IoT solutions, GraphQL,
+            and ETL processes for efficient data handling.
+          </p>
+          <p>
+            Passionate about building robust, high-performance backend systems
+            that solve real-world problems at scale.
+          </p>
+          <div class="about-stats">
+            <div class="stat-card">
+              <span class="stat-number" data-target="5">0</span>
+              <span class="stat-plus">+</span>
+              <span class="stat-label">Years Exp.</span>
+            </div>
+            <div class="stat-card">
+              <span class="stat-number" data-target="8">0</span>
+              <span class="stat-plus">+</span>
+              <span class="stat-label">Projects</span>
+            </div>
+            <div class="stat-card">
+              <span class="stat-number" data-target="15">0</span>
+              <span class="stat-plus">+</span>
+              <span class="stat-label">Technologies</span>
+            </div>
+          </div>
+          <div class="about-info">
+            <div class="info-item">
+              <i class="fas fa-map-marker-alt"></i>
+              <span>Coimbatore, India</span>
+            </div>
+            <div class="info-item">
+              <i class="fas fa-phone"></i>
+              <span>+91 994 474 7343</span>
+            </div>
+            <div class="info-item">
+              <i class="fas fa-envelope"></i>
+              <span>kumarsundhar12@gmail.com</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── Skills ──────────────────────────────────────────────── -->
+  <section class="section skills" id="skills">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">02. Skills</span>
+        <h2 class="section-title">Tech Stack</h2>
+      </div>
+      <div class="skills-grid">
+
+        <div class="skill-category reveal">
+          <div class="skill-cat-icon"><i class="fas fa-code"></i></div>
+          <h3>Backend Development</h3>
+          <div class="skill-tags">
+            <span>Python</span><span>FastAPI</span><span>Flask</span>
+            <span>Node.js</span><span>SQLAlchemy</span>
+            <span>pandas</span><span>NumPy</span>
+          </div>
+        </div>
+
+        <div class="skill-category reveal">
+          <div class="skill-cat-icon"><i class="fab fa-aws"></i></div>
+          <h3>Cloud — AWS</h3>
+          <div class="skill-tags">
+            <span>Lambda</span><span>API Gateway</span><span>DynamoDB</span>
+            <span>S3</span><span>Kinesis</span><span>Step Functions</span>
+            <span>IAM</span><span>IoT Core</span><span>Amazon Connect</span>
+          </div>
+        </div>
+
+        <div class="skill-category reveal">
+          <div class="skill-cat-icon"><i class="fab fa-microsoft"></i></div>
+          <h3>Cloud — Azure</h3>
+          <div class="skill-tags">
+            <span>Azure VM</span><span>Communication Services</span>
+            <span>Storage</span><span>PostgreSQL</span>
+            <span>Web App Service</span><span>Azure OpenAI</span><span>ACR</span><span>AKS</span>
+          </div>
+        </div>
+
+        <div class="skill-category reveal">
+          <div class="skill-cat-icon"><i class="fas fa-database"></i></div>
+          <h3>Database</h3>
+          <div class="skill-tags">
+            <span>PostgreSQL</span><span>MySQL</span><span>DynamoDB</span>
+            <span>NoSQL</span><span>Hasura Cloud</span><span>GraphQL</span>
+          </div>
+        </div>
+
+        <div class="skill-category reveal">
+          <div class="skill-cat-icon"><i class="fas fa-infinity"></i></div>
+          <h3>DevOps & CI/CD</h3>
+          <div class="skill-tags">
+            <span>Docker</span><span>GitLab CI/CD</span><span>Serverless Framework</span>
+            <span>AWS CDK</span><span>CloudFormation</span>
+            <span>CloudWatch</span><span>Kibana</span>
+          </div>
+        </div>
+
+        <div class="skill-category reveal">
+          <div class="skill-cat-icon"><i class="fas fa-phone-volume"></i></div>
+          <h3>Telephony & IVR</h3>
+          <div class="skill-tags">
+            <span>FreeSWITCH</span><span>Genesys Pure Cloud</span>
+            <span>IVR</span><span>Amazon Connect</span>
+          </div>
+        </div>
+
+        <div class="skill-category reveal">
+          <div class="skill-cat-icon"><i class="fas fa-chart-line"></i></div>
+          <h3>Logging & Analytics</h3>
+          <div class="skill-tags">
+            <span>Elasticsearch</span><span>Logstash</span><span>Kibana</span>
+            <span>Amazon OpenSearch</span>
+          </div>
+        </div>
+
+        <div class="skill-category reveal">
+          <div class="skill-cat-icon"><i class="fas fa-tools"></i></div>
+          <h3>Additional</h3>
+          <div class="skill-tags">
+            <span>REST APIs</span><span>WebSockets</span>
+            <span>Meta App Integration</span><span>GitHub</span>
+            <span>GitLab</span><span>Bitbucket</span><span>JIRA</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── Experience ──────────────────────────────────────────── -->
+  <section class="section experience" id="experience">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">03. Experience</span>
+        <h2 class="section-title">Work History</h2>
+      </div>
+      <div class="timeline">
+
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <div class="timeline-header">
+              <div>
+                <h3>Software Engineer</h3>
+                <p class="company"><i class="fas fa-building"></i> SBNA Software Solutions Pvt Ltd</p>
+              </div>
+              <span class="timeline-date">2021 – Present</span>
+            </div>
+            <ul class="timeline-points">
+              <li>Designed and developed scalable backend systems using AWS services — Lambda, API Gateway, DynamoDB, and Kinesis.</li>
+              <li>Worked with Genesys Pure Cloud, handling ETL data processing and optimizing customer experience workflows.</li>
+              <li>Integrated AWS IoT Core for real-time data processing and event-driven architecture.</li>
+              <li>Built and maintained FreeSWITCH-based contact center apps using Python and Node.js.</li>
+              <li>Developed CI/CD pipelines for Python, Node.js, C#, React, and Angular apps deploying to AKS via ACR.</li>
+              <li>Developed and optimized APIs using Hasura Cloud and GraphQL.</li>
+            </ul>
+            <div class="timeline-tech">
+              <span>Python</span><span>AWS</span><span>Azure</span>
+              <span>FastAPI</span><span>GraphQL</span><span>FreeSWITCH</span><span>Docker</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <div class="timeline-header">
+              <div>
+                <h3>System Administrator</h3>
+                <p class="company"><i class="fas fa-building"></i> Mazenet Solution</p>
+              </div>
+              <span class="timeline-date">Oct 2020 – Dec 2020</span>
+            </div>
+            <ul class="timeline-points">
+              <li>Installed, configured, and monitored software, hardware, networks, and IT infrastructure.</li>
+              <li>Created and managed Azure VMs and AWS EC2 instances as per client needs.</li>
+            </ul>
+            <div class="timeline-tech">
+              <span>Azure VM</span><span>AWS EC2</span><span>Linux</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <div class="timeline-header">
+              <div>
+                <h3>Junior Software Developer</h3>
+                <p class="company"><i class="fas fa-building"></i> Integra Global Solutions Corp</p>
+              </div>
+              <span class="timeline-date">Mar 2020 – Oct 2020</span>
+            </div>
+            <ul class="timeline-points">
+              <li>Developed <strong>Employee Time Sheet</strong> — a Java Swing AWT-based EXE tool for monitoring employee system access, login/logout tracking, and compliance enforcement.</li>
+            </ul>
+            <div class="timeline-tech">
+              <span>Java</span><span>Swing AWT</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── Projects ────────────────────────────────────────────── -->
+  <section class="section projects" id="projects">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">04. Projects</span>
+        <h2 class="section-title">What I've Built</h2>
+      </div>
+      <div class="projects-grid">
+
+        <div class="project-card reveal">
+          <div class="project-icon"><i class="fas fa-chart-bar"></i></div>
+          <div class="project-content">
+            <h3>successKPI</h3>
+            <p>Contact center performance analytics platform with ETL pipelines from Genesys Pure Cloud, real-time KPI dashboards, and customer experience optimization workflows.</p>
+            <div class="project-tech">
+              <span>Python</span><span>Genesys</span><span>ETL</span><span>AWS</span>
+            </div>
+          </div>
+          <div class="project-overlay">
+            <i class="fas fa-arrow-up-right-from-square"></i>
+          </div>
+        </div>
+
+        <div class="project-card reveal">
+          <div class="project-icon"><i class="fas fa-leaf"></i></div>
+          <div class="project-content">
+            <h3>Green IoT</h3>
+            <p>Real-time IoT data processing platform leveraging AWS IoT Core for event-driven architecture, sensor data ingestion, and environmental monitoring dashboards.</p>
+            <div class="project-tech">
+              <span>AWS IoT Core</span><span>Python</span><span>DynamoDB</span><span>Kinesis</span>
+            </div>
+          </div>
+          <div class="project-overlay">
+            <i class="fas fa-arrow-up-right-from-square"></i>
+          </div>
+        </div>
+
+        <div class="project-card reveal">
+          <div class="project-icon"><i class="fas fa-shield-alt"></i></div>
+          <div class="project-content">
+            <h3>Hostel Security System</h3>
+            <p>Security management system for hostel facilities with access control, real-time alerts, and monitoring capabilities for enhanced resident safety.</p>
+            <div class="project-tech">
+              <span>Python</span><span>FastAPI</span><span>PostgreSQL</span><span>AWS</span>
+            </div>
+          </div>
+          <div class="project-overlay">
+            <i class="fas fa-arrow-up-right-from-square"></i>
+          </div>
+        </div>
+
+        <div class="project-card reveal">
+          <div class="project-icon"><i class="fas fa-headset"></i></div>
+          <div class="project-content">
+            <h3>Contact Center Experience</h3>
+            <p>FreeSWITCH-based contact center application with IVR flows, real-time call processing, and customer interaction management using Python and Node.js.</p>
+            <div class="project-tech">
+              <span>FreeSWITCH</span><span>Python</span><span>Node.js</span><span>IVR</span>
+            </div>
+          </div>
+          <div class="project-overlay">
+            <i class="fas fa-arrow-up-right-from-square"></i>
+          </div>
+        </div>
+
+        <div class="project-card reveal">
+          <div class="project-icon"><i class="fas fa-comments"></i></div>
+          <div class="project-content">
+            <h3>SmartBridgeCX</h3>
+            <p>Communication bridge platform integrating Azure Communication Services for seamless messaging, voice applications, and multi-channel customer engagement.</p>
+            <div class="project-tech">
+              <span>Azure</span><span>Communication Services</span><span>Python</span>
+            </div>
+          </div>
+          <div class="project-overlay">
+            <i class="fas fa-arrow-up-right-from-square"></i>
+          </div>
+        </div>
+
+        <div class="project-card reveal">
+          <div class="project-icon"><i class="fas fa-dollar-sign"></i></div>
+          <div class="project-content">
+            <h3>Financial Management Service</h3>
+            <p>Scalable financial data management backend with GraphQL APIs via Hasura Cloud, ensuring high-performance data queries and seamless integrations.</p>
+            <div class="project-tech">
+              <span>Hasura</span><span>GraphQL</span><span>PostgreSQL</span><span>Python</span>
+            </div>
+          </div>
+          <div class="project-overlay">
+            <i class="fas fa-arrow-up-right-from-square"></i>
+          </div>
+        </div>
+
+        <div class="project-card reveal">
+          <div class="project-icon"><i class="fas fa-hands-helping"></i></div>
+          <div class="project-content">
+            <h3>Community First Services</h3>
+            <p>Support and services platform for community organizations with backend APIs, data management, and integration with third-party services.</p>
+            <div class="project-tech">
+              <span>Python</span><span>FastAPI</span><span>AWS</span><span>DynamoDB</span>
+            </div>
+          </div>
+          <div class="project-overlay">
+            <i class="fas fa-arrow-up-right-from-square"></i>
+          </div>
+        </div>
+
+        <div class="project-card reveal">
+          <div class="project-icon"><i class="fas fa-truck"></i></div>
+          <div class="project-content">
+            <h3>All Trans Software INC</h3>
+            <p>Transportation management system backend with real-time data processing, logistics tracking, and integration with AWS services for scalable operations.</p>
+            <div class="project-tech">
+              <span>Python</span><span>AWS Lambda</span><span>API Gateway</span><span>S3</span>
+            </div>
+          </div>
+          <div class="project-overlay">
+            <i class="fas fa-arrow-up-right-from-square"></i>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── Contact ──────────────────────────────────────────────── -->
+  <section class="section contact" id="contact">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">05. Contact</span>
+        <h2 class="section-title">Get In Touch</h2>
+      </div>
+      <div class="contact-wrapper reveal">
+        <div class="contact-info">
+          <p class="contact-lead">
+            I'm currently open to new opportunities. Whether you have a question,
+            a project in mind, or just want to say hi — my inbox is always open!
+          </p>
+          <div class="contact-items">
+            <a class="contact-item" href="mailto:kumarsundhar12@gmail.com">
+              <div class="ci-icon"><i class="fas fa-envelope"></i></div>
+              <div>
+                <span class="ci-label">Email</span>
+                <span class="ci-value">kumarsundhar12@gmail.com</span>
+              </div>
+            </a>
+            <a class="contact-item" href="tel:+919944747343">
+              <div class="ci-icon"><i class="fas fa-phone"></i></div>
+              <div>
+                <span class="ci-label">Phone</span>
+                <span class="ci-value">+91 994 474 7343</span>
+              </div>
+            </a>
+            <div class="contact-item">
+              <div class="ci-icon"><i class="fas fa-map-marker-alt"></i></div>
+              <div>
+                <span class="ci-label">Location</span>
+                <span class="ci-value">Coimbatore, India</span>
+              </div>
+            </div>
+          </div>
+          <div class="contact-socials">
+            <a href="https://linkedin.com/in/sundhar-kumar-0352a0141" target="_blank" class="social-link">
+              <i class="fab fa-linkedin"></i>
+            </a>
+            <a href="https://github.com/SUNDHAR-K2024" target="_blank" class="social-link">
+              <i class="fab fa-github"></i>
+            </a>
+            <a href="https://gitlab.com/sundharsbna" target="_blank" class="social-link">
+              <i class="fab fa-gitlab"></i>
+            </a>
+          </div>
+        </div>
+
+        <form class="contact-form" id="contactForm">
+          <div class="form-group">
+            <input type="text" id="name" placeholder=" " required />
+            <label for="name">Your Name</label>
+          </div>
+          <div class="form-group">
+            <input type="email" id="email" placeholder=" " required />
+            <label for="email">Your Email</label>
+          </div>
+          <div class="form-group">
+            <input type="text" id="subject" placeholder=" " required />
+            <label for="subject">Subject</label>
+          </div>
+          <div class="form-group">
+            <textarea id="message" rows="5" placeholder=" " required></textarea>
+            <label for="message">Message</label>
+          </div>
+          <button type="submit" class="btn btn-primary full-width">
+            <span>Send Message</span>
+            <i class="fas fa-paper-plane"></i>
+          </button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── Footer ──────────────────────────────────────────────── -->
+  <footer class="footer">
+    <div class="footer-content">
+      <p>Designed & Built by <span class="accent">Sundhar Kumar</span></p>
+      <p class="footer-sub">© 2026 · Backend Engineer · Coimbatore, India</p>
+    </div>
+    <a href="#hero" class="back-to-top" id="backToTop">
+      <i class="fas fa-arrow-up"></i>
+    </a>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
