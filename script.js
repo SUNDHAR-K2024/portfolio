@@ -34,14 +34,14 @@ document.querySelectorAll('a, button, .project-card, .skill-category, .stat-card
   });
 });
 
-// Click: ring briefly shrinks (ripple feel)
+// Click: reticle snaps inward, dot shrinks
 document.addEventListener('mousedown', () => {
   cursorOutline.classList.add('clicking');
-  cursorDot.style.transform = 'translate(-50%,-50%) rotate(45deg) scale(0.6)';
+  cursorDot.classList.add('clicking');
 });
 document.addEventListener('mouseup', () => {
   cursorOutline.classList.remove('clicking');
-  cursorDot.style.transform = '';
+  cursorDot.classList.remove('clicking');
 });
 
 /* ═══════════════════════════════════════════════════
@@ -106,7 +106,7 @@ class Particle {
   draw() {
     ctx.beginPath();
     ctx.arc(this.x, this.y, this.r, 0, Math.PI * 2);
-    ctx.fillStyle = `rgba(245, 166, 35, ${this.alpha})`;
+    ctx.fillStyle = `rgba(99, 102, 241, ${this.alpha})`;
     ctx.fill();
   }
 }
@@ -126,7 +126,7 @@ function drawConnections() {
         ctx.beginPath();
         ctx.moveTo(particles[i].x, particles[i].y);
         ctx.lineTo(particles[j].x, particles[j].y);
-        ctx.strokeStyle = `rgba(245,166,35,${0.06 * (1 - dist / 120)})`;
+        ctx.strokeStyle = `rgba(99,102,241,${0.07 * (1 - dist / 120)})`;
         ctx.lineWidth = 0.5;
         ctx.stroke();
       }
